@@ -7,51 +7,116 @@
 </head>
 
 <body>
-
+<!--  Puse el icono del carrito por aca porque no pude ponerme de acuerdo en donde lo  ponia  -->
 <header>
-    <h2>LO MEJOR EN INFORMÁTICA</h2>
+    <h2>LO MEJOR EN INFORMÁTICA</h2> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-shopping-cart-dollar">
+	<path stroke="none" d="M0 0h24v24H0z" fill="none" />
+	<path d="M4 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+	<path d="M13 17h-7v-14h-2" />
+	<path d="M6 5l14 1l-.575 4.022m-4.925 2.978h-8.5" />
+	<path d="M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5" />
+	<path d="M19 21v1m0 -8v1" />
+</svg>
+    
     <nav>
 <a href="">Inicio</a>
 
-<a href="">Productos</a>
+<a href="">Productos</a> 
     </nav>
     <div>
     <a href="">Iniciar sesión</a>
-
+    <a href="">Registrarse</a>
    </div>
 </header>
 
 <body>
 
-
+<!-- falto subir la imagen al repo -->
 <main>
     <section>
-     <img src="./background.webp.jpg" width="200" <!-- falto subir la imagen al repo -->
-     ><h3>Bienvenido a Nuestra Tienda</h3>
-
+     <img src="./background.webp.jpg" width="200" 
+     ><h2>Bienvenido a Nuestra Tienda</h2>
+    
 <p>Aqui encontraras las mejores  piezas necesarias para poder modificar y mejorar tus equipos electronicos</p>
     
 </section>
 
-<form  role="search">
-    <input type="text" placeholder="Buscar RAM, GPU,Tarjetas graficas o piezas electronicas"
+<form role="search">
     
-<button type="submit">-Buscar</button>
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-search">
-	<path stroke="none" d="M0 0h24v24H0z" fill="none" />
-	<path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
-	<path d="M21 21l-6 -6" />
-</svg>
-<form>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-search">
+        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+        <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+        <path d="M21 21l-6 -6" />
+    </svg>
 
+    <input type="text" placeholder="Buscar RAM, GPU, Tarjetas graficas o piezas electronicas">
+    
+    <button type="submit">Buscar</button>
+</form>
+<section class="catalog">
+    <h2>Nuestros Productos</h2>
+    <div class="product-grid">
+        
+        <article class="product-card">
+            <img src="./ramlaptop.jpg" alt="Memoria Ram 8gb Laptop" width="200">
+            <h3>Memoria Ram 8gb Laptop -%50 OFF</h3>
+            <p>8gb de ram  es el requisito mínimo para un buen rendimiento.</p>
+            <span class="price">$2578.99</span>
+            <button>Añadir a la lista de compras</button>
+        </article>
 
+        <article class="product-card">
+            <img src="./placamadre.webp" alt="Tarjeta Madre chingona" width="200">
+            <h3>Placa Tarjeta Madre Intel Lga 1150 H81 Ddr3 Sata Ssd M2 Hdmi Negro</h3>
+            <p>Si buscas armar tu pc sin gastar de mas esta es tu opcion.</p>
+            <span class="price">$48.00</span>
+            <button>Añadir a la lista de compras</button>
+        </article>
+
+        <article class="product-card">
+            <img src="./Procesador.webp" alt="Procesador Intel Core i5-4590" width="200">
+            <h3>Procesador Intel Core i5-4590 de 4 núcleos de cuarta generación para plataforma 1150.</h3>
+            <p>Usado, en excelente estado. No se prueba antes de enviarse porque antes servía.</p>
+            <span class="price">$10.43</span>
+            <button>Añadir a la lista de compras</button>
+        </article>
+
+        <article class="product-card">
+            <img src="./disco.webp" alt="Unidad de Estado Sólido 256GB" width="200">
+            <h3>Unidad de Estado Sólido 256GB</h3>
+            <p>Alta velocidad de lectura y escritura, ideal para juegos y aplicaciones intensivas.</p>
+            <span class="price">$65.99</span>
+            <button>Añadir a la lista de compras</button>
+        </article>
+
+        <article class="product-card">
+            <img src="./pc-destruida.jpg" alt="PC gaming" width="200">
+            <h3>Combo CPU + MONITOR (Detalles de uso)</h3>
+            <p>Tu combo perfecto para trabajar o jugar. Puede correr juegos como Minecraft, Call Of Duty Modern Warfare 4, Grand Theft Auto VI, (entre otros) permitiendote disfrutar de una experiencia de juego sin interrupciones y sin caida de FPS.</p>
+            <span class="price">$119.99</span>
+            <button>Añadir a la lista de compras</button>
+        </article>
+
+        <article class="product-card">
+            <img src="./dildo.jpg" alt="SQLITO 3000" width="200">
+            <h3>SQLITO 3000  --LO MAS VENDIDO!!</h3>
+            <p>Si buscar matar las ganas, aqui tenemos un dildo con 7 turbo-velocidades, bluetooth, Spotify, carga inalámbrica y ademas podemos personalizarlo con el rostro de quien tu quieras :3...aprovecha esta oferta, aqui el estuche eres tu.</p>
+            <span class="price">$75.00</span>
+            <button>Añadir a la lista de compras</button>
+        </article>
+
+    </div>
+</section>
+<section></section>
 </main>
 
 
 
 
 <footer>
-<p>Derechos reservados 2024 - PNF Informatica
+<p>La garantia de los productos vence en el momento en que  lo toca debido al coronavirus</p>
+<p>Derechos reservados 2026 - PNF Informatica
 </p>
+
 </footer>
 </html>
